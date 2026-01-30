@@ -38,6 +38,10 @@ GPU 1: 모델 전체, grad 전체
 GPU 2: 모델 전체, grad 전체
 ```
 
+**DDP 예제:** `ddp/` 폴더 참고
+- `single_gpu.py`: 단일 GPU 학습 (301초)
+- `multi_gpu.py`: DDP 학습 (175초) - 약 1.7배 빨라짐
+
 ### FSDP (Fully Sharded Data Parallel)
 
 DDP의 문제: 각 GPU가 모델 전체를 들고 있음. 모델이 커지면 메모리 낭비.
